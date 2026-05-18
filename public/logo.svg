@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06080f"/>
+      <stop offset="50%" stop-color="#0a0e1a"/>
+      <stop offset="100%" stop-color="#080c18"/>
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="256" cy="256" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.12"/>
+      <stop offset="40%" stop-color="#4f46e5" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="prismFace1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="prismFace2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#3730a3"/>
+    </linearGradient>
+    <linearGradient id="prismFace3" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="prismHighlight" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#c7d2fe" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="beam0" x1="256" y1="256" x2="376" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="beam1" x1="256" y1="256" x2="426" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="beam2" x1="256" y1="256" x2="376" y2="376" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="beam3" x1="256" y1="256" x2="256" y2="426" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="beam4" x1="256" y1="256" x2="136" y2="376" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="beam5" x1="256" y1="256" x2="86" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="beam6" x1="256" y1="256" x2="136" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#e879f9" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="beam7" x1="256" y1="256" x2="256" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <filter id="prismGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="dotGlow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="beamGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="108" fill="url(#ambientGlow)"/>
+
+  <circle cx="256" cy="256" r="170" fill="none" stroke="#6366f1" stroke-width="0.6" opacity="0.05" stroke-dasharray="3 9"/>
+  <circle cx="256" cy="256" r="120" fill="none" stroke="#6366f1" stroke-width="0.5" opacity="0.04" stroke-dasharray="2 8"/>
+  <circle cx="256" cy="256" r="70" fill="none" stroke="#818cf8" stroke-width="0.5" opacity="0.03" stroke-dasharray="2 6"/>
+
+  <g filter="url(#beamGlow)">
+    <path d="M278,234 Q330,180 376,136" fill="none" stroke="url(#beam0)" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M290,256 Q358,256 426,256" fill="none" stroke="url(#beam1)" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M278,278 Q330,330 376,376" fill="none" stroke="url(#beam2)" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M256,290 Q256,358 256,426" fill="none" stroke="url(#beam3)" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M234,278 Q180,330 136,376" fill="none" stroke="url(#beam4)" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M222,256 Q155,256 86,256" fill="none" stroke="url(#beam5)" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M234,234 Q180,180 136,136" fill="none" stroke="url(#beam6)" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M256,222 Q256,155 256,86" fill="none" stroke="url(#beam7)" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#dotGlow)">
+    <circle cx="376" cy="136" r="6.5" fill="#06b6d4"/>
+    <circle cx="426" cy="256" r="6.5" fill="#22d3ee"/>
+    <circle cx="376" cy="376" r="6.5" fill="#2dd4bf"/>
+    <circle cx="256" cy="426" r="6.5" fill="#34d399"/>
+    <circle cx="136" cy="376" r="6.5" fill="#a78bfa"/>
+    <circle cx="86" cy="256" r="6.5" fill="#c084fc"/>
+    <circle cx="136" cy="136" r="6.5" fill="#e879f9"/>
+    <circle cx="256" cy="86" r="6.5" fill="#38bdf8"/>
+  </g>
+
+  <g filter="url(#softGlow)" opacity="0.5">
+    <circle cx="332" cy="182" r="2" fill="#06b6d4"/>
+    <circle cx="348" cy="256" r="2" fill="#22d3ee"/>
+    <circle cx="332" cy="330" r="2" fill="#2dd4bf"/>
+    <circle cx="256" cy="348" r="2" fill="#34d399"/>
+    <circle cx="180" cy="330" r="2" fill="#a78bfa"/>
+    <circle cx="164" cy="256" r="2" fill="#c084fc"/>
+    <circle cx="180" cy="182" r="2" fill="#e879f9"/>
+    <circle cx="256" cy="164" r="2" fill="#38bdf8"/>
+  </g>
+
+  <g transform="translate(256, 256)" filter="url(#prismGlow)">
+    <polygon points="0,-52 45,0 0,52 -45,0" fill="url(#prismFace1)" stroke="none"/>
+    <polygon points="0,-52 45,0 0,0 -45,0" fill="url(#prismFace2)" stroke="none" opacity="0.9"/>
+    <polygon points="0,0 45,0 0,52" fill="url(#prismFace3)" stroke="none" opacity="0.85"/>
+    <polygon points="0,-52 22,-26 0,0 -22,-26" fill="url(#prismHighlight)" stroke="none"/>
+    <polygon points="0,-52 45,0 22,-26" fill="#a5b4fc" opacity="0.15" stroke="none"/>
+    <line x1="0" y1="-52" x2="45" y2="0" stroke="#c7d2fe" stroke-width="0.8" opacity="0.3"/>
+    <line x1="45" y1="0" x2="0" y2="52" stroke="#818cf8" stroke-width="0.5" opacity="0.2"/>
+    <line x1="0" y1="52" x2="-45" y2="0" stroke="#6366f1" stroke-width="0.5" opacity="0.15"/>
+    <line x1="-45" y1="0" x2="0" y2="-52" stroke="#818cf8" stroke-width="0.5" opacity="0.2"/>
+    <line x1="0" y1="-52" x2="0" y2="52" stroke="#a5b4fc" stroke-width="0.3" opacity="0.15"/>
+    <line x1="-45" y1="0" x2="45" y2="0" stroke="#a5b4fc" stroke-width="0.3" opacity="0.15"/>
+    <circle cx="0" cy="0" r="8" fill="#c7d2fe" opacity="0.25"/>
+    <circle cx="0" cy="0" r="3" fill="#e0e7ff" opacity="0.4"/>
+  </g>
+</svg>
