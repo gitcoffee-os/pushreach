@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "declaration": true,
+    "declarationMap": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "lib": ["ES2022", "DOM"],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@gitcoffee-os/pushreach-ui": ["../../packages/aircenter-engine/air-design/pushreach-ui/dist/index.d.ts"],
+      "@gitcoffee-os/crudbot": ["./node_modules/@gitcoffee-os/crudbot/dist/index.d.ts"],
+      "@gitcoffee-os/pushreach-utils": ["../../packages/aircenter-engine/air-utils/pushreach-utils/dist/index.d.ts"],
+      "@gitcoffee-os/pushreach-utils/auth": ["../../packages/aircenter-engine/air-utils/pushreach-utils/dist/auth.d.ts"]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
